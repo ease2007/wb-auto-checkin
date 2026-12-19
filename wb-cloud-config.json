@@ -1,0 +1,21 @@
+{
+  "v": 1,
+  "state_node_id": "MoHsSzZzShuEaTBfLJhCUl",
+  "runner_node_id": "H6qdFOfzutOb41dcz3wlkY",
+  "tasks": {
+    "signin": {
+      "id": "18037467",
+      "name": "WorkBuddy 每日自动签到",
+      "cron": "0 0 5 * * *",
+      "updated_at": 1797388011
+    },
+    "travel": {
+      "id": "18037469",
+      "name": "WorkBuddy 每日自动派宠物旅行",
+      "cron": "0 0 8 * * *",
+      "updated_at": 1797388012
+    }
+  },
+  "state_synced_at": 1797387125,
+  "state_uid_prefix": "500c2830"
+}
